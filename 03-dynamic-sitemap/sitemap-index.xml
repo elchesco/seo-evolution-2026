@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap INDEX. References every concrete sitemap so search engines
+  follow the tree from one URL instead of us listing thousands of
+  blog/profile/salary URLs inline.
+
+  - sitemap-landing.xml is the hand-curated list of marketing /
+    static pages (also in this bucket).
+  - sitemap-{blog,profiles,salarios}.xml are dynamic, served by the
+    backend at api.myapp.example. Verify ``api.myapp.example`` as a
+    separate property in Google Search Console + Bing Webmaster Tools
+    once so cross-host sitemaps are accepted.
+-->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://myapp.example/sitemap-landing.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://api.myapp.example/sitemap-blog.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://api.myapp.example/sitemap-profiles.xml</loc>
+  </sitemap>
+</sitemapindex>

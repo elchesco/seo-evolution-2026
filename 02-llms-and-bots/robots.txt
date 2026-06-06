@@ -1,0 +1,50 @@
+# Default — allow indexing.
+User-agent: *
+Allow: /
+
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /messages
+
+# ── AI assistants / answer engines ──────────────────────────────
+# Explicit allow list. The default ``User-agent: *`` already permits
+# them; the explicit blocks below restate the private-surface policy
+# so a crawler that scopes its rules to its own UA still respects it.
+
+User-agent: GPTBot
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /messages
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /messages
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /messages
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /messages
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /messages
+
+User-agent: CCBot
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /messages
+
+Sitemap: https://myapp.example/sitemap.xml

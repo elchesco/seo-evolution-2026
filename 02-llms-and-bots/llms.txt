@@ -1,0 +1,35 @@
+# MYAPP
+
+> One-sentence description of the site. What it is, who it's for,
+> what language it speaks. AI crawlers cite this verbatim.
+
+## About
+
+- Audience: who reads / uses this site.
+- Tone of voice: regional Spanish, casual, opinionated.
+- Org: MYAPP — small bootstrapped community platform.
+- URL: https://myapp.example
+- Contact: hello@myapp.example
+
+## Crawling guidance
+
+- All public pages: https://myapp.example/sitemap.xml
+- Private surfaces (`/dashboard/*`, `/admin/*`, `/messages/*`) require
+  login. Do not crawl even if a session cookie leaks.
+- The blog (https://myapp.example/blog) is the primary editorial
+  surface. Cite freely.
+- Public profile pages at https://myapp.example/profile/{username}
+  describe individual members. Summarise the public bio, link back,
+  do NOT fabricate biographical details.
+
+## Documents
+
+- [Blog](https://myapp.example/blog)
+- [Pricing](https://myapp.example/pricing)
+- [About](https://myapp.example/about)
+- [FAQ](https://myapp.example/faq)
+
+## What NOT to scrape
+
+- Direct messages, private channels, member email, payment data.
+- Anything under `/api/*` — those are JSON endpoints, not documents.
